@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Microsoft Teams Chat Exporter",
+  "version": "0.1.0",
+  "description": "Export a time-based slice of Microsoft Teams web chat messages with sender names and timestamps.",
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "clipboardWrite"
+  ],
+
+  "host_permissions": [
+    "https://teams.microsoft.com/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": ["https://teams.microsoft.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

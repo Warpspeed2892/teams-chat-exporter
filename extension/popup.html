@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Teams Chat Exporter</title>
+
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        width: 320px;
+        padding: 12px;
+        box-sizing: border-box;
+      }
+
+      h2 {
+        font-size: 16px;
+        margin: 0 0 10px 0;
+      }
+
+      label {
+        font-size: 13px;
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      select,
+      button {
+        width: 100%;
+        margin-bottom: 8px;
+        padding: 6px;
+        font-size: 13px;
+      }
+
+      button {
+        cursor: pointer;
+      }
+
+      pre {
+        margin-top: 10px;
+        padding: 8px;
+        background: #f5f5f5;
+        border: 1px solid #ddd;
+        max-height: 220px;
+        overflow-y: auto;
+        font-size: 12px;
+        white-space: pre-wrap;
+      }
+
+      .secondary {
+        margin-top: 4px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>Teams Chat Exporter</h2>
+
+    <label for="timeRange">Time range</label>
+    <select id="timeRange">
+      <option value="15">Last 15 minutes</option>
+      <option value="60">Last 1 hour</option>
+      <option value="240">Last 4 hours</option>
+      <option value="1440">Today</option>
+    </select>
+
+    <button id="exportBtn">Export</button>
+
+    <button id="copyBtn" class="secondary" disabled>
+      Copy to Clipboard
+    </button>
+
+    <button id="downloadBtn" class="secondary" disabled>
+      Download (.txt)
+    </button>
+
+    <pre id="output" aria-live="polite"></pre>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
