@@ -16,14 +16,16 @@
   ],
 
   "host_permissions": [
-    "https://teams.microsoft.com/*"
-  ],
-
-  "content_scripts": [
-    {
-      "matches": ["https://teams.microsoft.com/*"],
-      "js": ["content.js"],
-      "run_at": "document_idle"
-    }
-  ]
-}
+  "https://teams.microsoft.com/*",
+  "https://teams.cloud.microsoft/*"
+],
+"content_scripts": [
+  {
+    "matches": [
+      "https://teams.microsoft.com/*",
+      "https://teams.cloud.microsoft/*"
+    ],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }
+]
