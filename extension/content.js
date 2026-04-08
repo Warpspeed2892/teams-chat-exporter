@@ -1,3 +1,4 @@
+console.log("✅ Teams Chat Exporter content script loaded");
 /**
  * Content script for Teams Chat Exporter
  *
